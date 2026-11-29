@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Primary metadata -->
+    <title>Nicole Blazier | Front-End Engineer &amp; UX/UI Developer</title>
+    <meta name="description"
+          content="Front-end engineer and UX/UI developer with 7+ years of experience building accessible, scalable web applications. Based in San Antonio, Texas.">
+    <link rel="canonical" href="https://nicole-blazier.netlify.app/">
+
+    <!-- Open Graph metadata -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Nicole Blazier | Front-End Engineer &amp; UX/UI Developer">
+    <meta property="og:description" content="Building accessible, scalable web applications with a UX/UI design perspective.">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:site_name" content="Nicole Blazier Portfolio">
+    <meta property="og:url" content="https://nicole-blazier.netlify.app/">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png">
+
+    <!-- JavaScript -->
+    <script src="./particles.js" defer></script>
+</head>
+<body id="home">
+<a class="skip-link" href="#main-content">
+    Skip to main content
+</a>
+<header class="site-header">
+    <div class="wrap header-inner">
+        <a class="brand" href="#home"><strong>nb.</strong><span>NICOLE BLAZIER &nbsp;/ FRONT END DEVELOPER</span></a>
+        <nav aria-label="Main navigation">
+            <a href="#home">Home</a><a href="#projects">Projects</a><a href="#about">About</a>
+            <a class="button dark-button" href="#contact">Let’s talk ↗</a>
+        </nav>
+    </div>
+</header>
+<main id="main-content" tabindex="-1">
+    <section class="wrap hero" aria-labelledby="intro-title">
+        <canvas id="hero-particles" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+            <p class="eyebrow available">Available for hire</p>
+            <h1 id="intro-title">Nicole Blazier</h1>
+            <p class="roles">Front-end Engineer<br>UX/UI Developer</p>
+            <div class="intro">
+                <p>I build accessible web interfaces that make complex tasks easier to complete. I bring a UX/UI design
+                    perspective to front-end development, from shaping user flows to building scalable code.</p>
+                <p>Based in San Antonio, TX.</p>
+            </div>
+            <div class="hero-actions">
+                <a class="button purple-button" href="#projects">Explore my work ↓</a>
+                <a href="#about">A little about me ↗</a>
+            </div>
+            <div class="social">
+                <p>Connect with me</p>
+                <div class="social-links">
+                    <a href="https://github.com/NicoleBlazier" aria-label="GitHub">
+                      <img src="assets/github.svg" alt="">
+                    </a>
+                    <a href="https://www.linkedin.com/in/nicole-blazier-55129723/" aria-label="LinkedIn" >
+                      <img src="assets/linkedin.svg" alt="">
+                    </a>
+                    <a href="https://codepen.io/Nikki-Blazier" aria-label="CodePen">
+                      <img src="assets/codepen.svg" alt="">
+                    </a>
+                    <a class="resume" href="docs/NicoleBlazierResume.pdf" download>
+                      <img src="assets/download.svg" alt="">
+                      Download résumé
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img class="portrait" src="assets/nicole.webp" alt="Nicole Blazier standing in a plaza in front of a church"
+                 width="365" height="442">
+            <div class="terminal">
+                <div class="terminal-bar"><span>~/nicole/portfolio</span><span aria-hidden="true">● ● ●</span></div>
+                <pre><code><span>const developer = {</span>
+  focus: "make the next step clear",
+  mindset: "think like a designer, <br>&nbsp;&nbsp; build like an engineer",
+  status: "ready to build"
+<span>};</span></code></pre>
+            </div>
+        </div>
+    </section>
+
+    <section class="wrap projects" id="projects" aria-labelledby="projects-title">
+        <p class="eyebrow">01 / Selected projects</p>
+        <div class="section-heading">
+            <h2 id="projects-title">A few things I’ve built.</h2>
+            <p class="eyebrow">Selected projects — 2026</p>
+        </div>
+
+        <div class="project-grid">
+            <!-- GridSight -->
+            <article>
+                <div class="preview preview--gridsight">
+                    <img
+                            src="assets/projects/grid-sight.webp"
+                            alt="GridSight energy dashboard displaying electricity demand metrics and forecast comparisons"
+                            width="2048"
+                            height="1156"
+                            loading="lazy"
+                            decoding="async"
+                    >
+                </div>
+                <h3>
+                    <small>01</small>
+                    GridSight
+                    <a href="https://grid-sight-utility.netlify.app/overview"
+                       aria-label="Explore the GridSight application">↗</a>
+                </h3>
+                <p>
+                    An energy analytics dashboard integrating ERCOT and EIA data
+                    to visualize electricity demand, generation, fuel mix, and
+                    regional performance.
+                </p>
+                <ul class="stack">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>REST APIs</li>
+                    <li>Data visualization</li>
+                </ul>
+            </article>
+
+            <!-- Nicole Design System -->
+            <article>
+                <div class="preview preview--design-system">
+                    <img
+                            src="assets/projects/nicole-design-system.webp"
+                            alt="Nicole Design System interface showcasing design foundations and reusable component patterns"
+                            width="2048"
+                            height="1159"
+                            loading="lazy"
+                            decoding="async"
+                    >
+                </div>
+                <h3>
+                    <small>02</small>
+                    Nicole Design System
+                    <a href="https://nicole-design-system.netlify.app/"
+                       aria-label="Explore the Nicole Design System">↗</a>
+                </h3>
+                <p>
+                    A reusable, accessible design system featuring interactive
+                    components, design tokens, visual foundations, and practical
+                    interface patterns.
+                </p>
+                <ul class="stack">
+                    <li>React</li>
+                    <li>TypeScript</li>
+                    <li>CSS</li>
+                    <li>Accessibility</li>
+                </ul>
+            </article>
+        </div>
+        <div class="project-footer">
+            <p>More experiments, side quests, and things in progress.</p>
+            <a href="https://github.com/NicoleBlazier">Find me on GitHub ↗</a>
+        </div>
+    </section>
+
+    <div class="dark-section" id="about">
+        <section class="wrap about" aria-labelledby="about-title">
+            <p class="eyebrow">02 / A little about me</p>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <h2 id="about-title">I care about how it works.<br>And how it feels to use.</h2>
+                    <p>I am a front-end developer with a background in UX/UI design. I like making complicated tasks
+                        feel straightforward and building accessible interfaces that help people find what they need. I
+                        put the same care into writing code my teammates can understand, maintain, and build on.</p>
+                    <p>Away from the keyboard? Usually chasing a good coffee, a new hiking trail, or an idea worth
+                        exploring.</p>
+                    <p>Good software is a team sport. Let’s make something useful.</p>
+                </div>
+                <img class="portrait" src="assets/nicole.webp"
+                     alt="Nicole Blazier standing in a plaza in front of a church" width="365" height="442">
+            </div>
+        </section>
+        <section class="wrap experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Work Experience</h2>
+            <div class="experience-grid">
+                <article>
+                    <h3>CPS Energy</h3>
+                    <div class="job-meta">
+                      <span>UX/UI Developer</span>
+                      <span>Sept 2023 – Jun 2026</span>
+                    </div>
+                    <h4>AutoReconnect</h4>
+                    <p>Built <strong>14 reusable</strong> JavaScript components and <strong>8 API integrations</strong>
+                        for a legacy payment portal. Resolved <strong>20+</strong> front-end UI bugs.</p>
+                    <h4>Residential Redesigns</h4>
+                    <p>Built <strong>30+</strong> reusable AEM components, enhanced <strong>WCAG 2.1</strong>
+                        accessibility, and streamlined user flows to boost engagement by <strong>30%</strong>.</p>
+                </article>
+                <article>
+                    <h3>Novartis</h3>
+                    <div class="job-meta"><span>UX/UI Developer</span><span>Jan 2019 – Apr 2022</span></div>
+                    <h4>PharmaLedger · Supply Chain &amp; ePI</h4>
+                    <p>Developed React interfaces and <strong>10+</strong> user flows. Built ePI access to approved drug
+                        leaflets through <strong>GS1 2D DataMatrix</strong> scanning.</p>
+                    <h4>AE Brain · AI/ML</h4>
+                    <p>Developed <strong>React interfaces</strong> for a BERT-based
+                      adverse-event detection platform, contributing to a
+                      <strong>$30M annual</strong> reduction in pharmacovigilance costs.</p>
+                </article>
+            </div>
+        </section>
+        <section class="wrap skills" aria-labelledby="skills-title">
+            <h2 id="skills-title">Skills &amp; toolkit</h2>
+            <div class="skills-grid">
+                <div>
+                    <h3><small>01</small> Front-end development</h3>
+                    <ul>
+                      <li>JavaScript</li>
+                      <li>TypeScript</li>
+                      <li>React</li>
+                      <li>HTML5</li>
+                      <li>CSS3</li>
+                      <li>Sass</li>
+                      <li>Angular</li>
+                      <li>JSP</li>
+                      <li>Bootstrap</li>
+                      <li>Material UI</li>
+                      <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><small>02</small> Tools &amp; platforms</h3>
+                    <ul>
+                        <li>REST APIs</li>
+                        <li>AEM</li>
+                        <li>GitLab</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                        <li>IntelliJ</li>
+                        <li>npm</li>
+                        <li>Postman</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3><small>03</small> Design &amp; collaboration</h3>
+                    <ul>
+                        <li>Figma</li>
+                        <li>Adobe XD</li>
+                        <li>Jira</li>
+                        <li>Confluence</li>
+                        <li>Agile</li>
+                        <li>Scrum</li>
+                        <li>Accessibility (WCAG 2.1)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-grid">
+            <div class="contact-copy">
+                <h2 id="contact-title">Let's talk about <br> your team</h2>
+                <p>I'm based in San Antonio, TX and open to full-time front-end and UX/UI development roles.</p>
+                <p class="eyebrow available">Open to full-time roles. On-site in San Antonio or remote.</p>
+            </div>
+            <div class="contact-card">
+                <h3>Have a role in mind?</h3>
+                <p>I bring a front-end engineering mindset and a UX/UI design background to building accessible,
+                    thoughtful experiences.</p>
+                <p>I’d love to hear about your team.</p>
+                <a class="button dark-button" href="mailto:nicole.blazier@gmail.com">Email me <span
+                        aria-hidden="true">↗</span></a>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="wrap site-footer">
+    <p>© 2026 Nicole Blazier</p>
+    <p>Built with intention. Always a work in progress.</p>
+    <a href="#home">Back to top ↑</a>
+</footer>
+</body>
+</html>
